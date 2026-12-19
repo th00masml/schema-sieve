@@ -12,6 +12,8 @@ It is **not an LLM**, an agent framework, a semantic embedding service or a loss
 
 > **In one sentence:** put `schema-sieve` between your tools and your model to reduce bulky tool outputs and noisy tool catalogs before they enter the context window.
 
+**Development transparency:** Generative AI assisted with implementation and documentation, but the library makes no LLM calls at runtime. Read the [AI usage disclosure](AI_USAGE.md) for details.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-signal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-signal-light.svg">
