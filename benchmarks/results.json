@@ -1,0 +1,24 @@
+{
+  "tool_pruner": {
+    "seed": 42,
+    "catalog_size": 40,
+    "queries": 20,
+    "recall_at_5": 1.0,
+    "latency_p95_ms_at_5": 2.2414,
+    "recall_at_10": 1.0,
+    "latency_p95_ms_at_10": 1.3638,
+    "recall_at_15": 1.0,
+    "latency_p95_ms_at_15": 1.5201
+  },
+  "payload_sieve": {
+    "seed": 42,
+    "payloads": 10,
+    "records_per_payload": 80,
+    "path_survival_rate_800": 1.0,
+    "token_reduction_percent_800": 90.25,
+    "latency_p95_ms_800": 1094.0401,
+    "path_survival_rate_1500": 1.0,
+    "token_reduction_percent_1500": 90.25,
+    "latency_p95_ms_1500": 1001.0821
+  }
+}
